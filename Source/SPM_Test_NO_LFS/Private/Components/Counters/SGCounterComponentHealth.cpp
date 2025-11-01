@@ -1,6 +1,5 @@
 ﻿#include "Components/Counters/SGCounterComponentHealth.h"
 
-#include "SPM_Test_NO_LFS.h"
 #include "Components/SGHealthComponent.h"
 #include "Core/SGUpgradeSubsystem.h"
 #include "Pickups/SGPickUpHealthPack.h"

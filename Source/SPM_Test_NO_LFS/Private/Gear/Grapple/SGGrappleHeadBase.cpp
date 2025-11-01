@@ -3,8 +3,6 @@
 
 #include "Gear/Grapple/SGGrappleHeadBase.h"
 
-#include "Components/CapsuleComponent.h"
-#include "PhysicsEngine/PhysicsConstraintComponent.h"
 // Sets default values
 ASGGrappleHeadBase::ASGGrappleHeadBase()
 {

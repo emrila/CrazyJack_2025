@@ -5,7 +5,6 @@
 #include "Components/Button.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
 #include "Kismet/GameplayStatics.h"
-#include "Objectives/SGGameObjectivesHandler.h"
 
 void USGTerminalWidget::NativeConstruct()
 {

@@ -1,7 +1,5 @@
 ﻿#include "../../../../Public/UI/SlateWidgets/SWidgetData/WidgetConstructionData.h"
 
-#include <comdef.h>
-
 void FTextData::ApplyStyle(TSharedRef<STextBlock>& TextBlock) const
 {
 	TextBlock->SetText(Text);

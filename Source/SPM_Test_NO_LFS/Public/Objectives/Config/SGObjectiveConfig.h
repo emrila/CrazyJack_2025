@@ -10,7 +10,6 @@ Written by
 
 #include "CoreMinimal.h"
 #include "Objectives/SGObjectiveBase.h"
-#include "UObject/NoExportTypes.h"
 #include "SGObjectiveConfig.generated.h"
 
 /**

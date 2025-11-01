@@ -4,9 +4,7 @@
 
 #include "Enemies/Components/SGEnemyProjectile.h"
 #include "GameFramework/Character.h"
-#include "GameFramework/ProjectileMovementComponent.h"
 #include "Kismet/GameplayStatics.h"
-#include "Utils/SGObjectPoolSubsystem.h"
 
 USGEnemyShootAttackComponent::USGEnemyShootAttackComponent()
 {

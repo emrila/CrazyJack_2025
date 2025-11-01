@@ -6,13 +6,9 @@
 #include "Objectives/SGObjectiveBase.h"
 #include "Objectives/SGObjectiveToolTipWidget.h"
 #include "Pickups/SGPickUpObjectiveCollect.h"
-#include "Player/SGPlayerCharacter.h"
-#include "Player/SGPlayerController.h"
 #include "Objectives/SGTerminalWidget.h"
 #include "Components/Button.h"
 #include "Core/SGGameInstance.h"
-#include "Kismet/GameplayStatics.h"
-#include "Objectives/SGHorizontalBoxObjective.h"
 #include "Objectives/SGObjectiveDefendThePod.h"
 
 // Sets default values

@@ -7,7 +7,6 @@
 #include "Enemies/AI/SGAIControllerEnemy.h"
 #include "Enemies/Characters/SGEnemyCharacter.h"
 #include "Enemies/Managers/SGEnemySpawnManager.h"
-#include "Kismet/GameplayStatics.h"
 #include "Utils/SGObjectPoolSubsystem.h"
 
 USGBTTask_KillSelf::USGBTTask_KillSelf()

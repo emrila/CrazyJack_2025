@@ -3,7 +3,6 @@
 
 #include "Enemies/Components/SGEnemyMeleeAttackComponent.h"
 
-#include "Components/CapsuleComponent.h"
 #include "GameFramework/Character.h"
 #include "Kismet/GameplayStatics.h"
 

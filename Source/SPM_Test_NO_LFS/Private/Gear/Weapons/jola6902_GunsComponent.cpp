@@ -1,13 +1,12 @@
 // Joel Larsson Wendt || jola6902
 
 #include "Gear/Weapons/jola6902_GunsComponent.h"
-#include "Gear/Weapons/SGGun.h"
-//#include "UI/Widgets/SGWeaponsHUD.h"
-#include "InputAction.h"
+
 #include "EnhancedInputComponent.h"
+#include "InputAction.h"
 #include "SPM_Test_NO_LFS.h"
+#include "Gear/Weapons/SGGun.h"
 #include "Player/SGPlayerCharacter.h"
-//#include "Blueprint/UserWidget.h"
 
 // Public
 Ujola6902_GunsComponent::Ujola6902_GunsComponent()

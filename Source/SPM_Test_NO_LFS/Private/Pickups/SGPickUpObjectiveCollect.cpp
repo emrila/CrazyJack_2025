@@ -1,6 +1,5 @@
 ﻿#include "Pickups/SGPickUpObjectiveCollect.h"
 
-#include "Objectives/SGGameObjectivesHandler.h"
 #include "Components/StaticMeshComponent.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
 #include "Kismet/GameplayStatics.h"

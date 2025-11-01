@@ -1,7 +1,5 @@
 ﻿#include "../../../Public/UI/SlateWidgets/DefaultButton.h"
 
-#include "SPM_Test_NO_LFS.h"
-
 void SDefaultButtonWidget::Construct(const FArguments& InArgs)
 {
 	ButtonData = InArgs._InButtonData;

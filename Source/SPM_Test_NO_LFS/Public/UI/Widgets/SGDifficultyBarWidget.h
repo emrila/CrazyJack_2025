@@ -10,7 +10,6 @@ Written by
 #pragma once
 
 #include "CoreMinimal.h"
-#include "../../Objectives/SGGameObjectivesHandler.h"
 #include "Blueprint/UserWidget.h"
 #include "SGDifficultyBarWidget.generated.h"
 

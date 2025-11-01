@@ -4,7 +4,6 @@
 #include "Objectives/SGObjectiveKillEmAll.h"
 #include "Objectives/SGObjectiveToolTipWidget.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
-#include "Objectives/SGGameObjectivesHandler.h"
 #include "Objectives/SGHorizontalBoxObjective.h"
 
 void ASGObjectiveKillEmAll::OnStart()

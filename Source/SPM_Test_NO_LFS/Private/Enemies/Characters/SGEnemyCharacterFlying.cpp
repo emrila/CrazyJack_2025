@@ -3,7 +3,6 @@
 
 #include "Enemies/Characters/SGEnemyCharacterFlying.h"
 
-#include "Components/CapsuleComponent.h"
 #include "Enemies/Components/SGEnemyChargeAttackComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
 

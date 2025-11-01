@@ -1,6 +1,5 @@
 ﻿#include "Components/Counters/SGCounterComponentOrbs.h"
 
-#include "SPM_Test_NO_LFS.h"
 #include "Core/SGUpgradeGuardSubsystem.h"
 #include "Core/SGUpgradeSubsystem.h"
 #include "Pickups/SGPickUpOrbs.h"

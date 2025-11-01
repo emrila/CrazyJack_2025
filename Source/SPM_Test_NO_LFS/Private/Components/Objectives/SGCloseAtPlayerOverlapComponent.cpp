@@ -3,7 +3,7 @@
 // comment
 #include "Components/Objectives/SGCloseAtPlayerOverlapComponent.h"
 
-#include "Core/SGObjectiveHandlerSubSystem.h"
+#include "SPM_Test_NO_LFS.h"
 #include "Kismet/GameplayStatics.h"
 #include "Player/SGPlayerCharacter.h"
 
@@ -56,4 +56,3 @@ void USGCloseAtPlayerOverlapComponent::Close(UPrimitiveComponent* OverlappedComp
 		}
 	}
 }
-

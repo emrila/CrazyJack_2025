@@ -2,7 +2,6 @@
 #include "Objectives/SGObjectiveToolTipWidget.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
 #include "Kismet/GameplayStatics.h"
-#include "Objectives/SGGameObjectivesHandler.h"
 #include "Objectives/SGHorizontalBoxObjective.h"
 #include "Pickups/SGPickUpObjectiveCollect.h"
 #include "Utils/SGObjectPoolSubsystem.h"

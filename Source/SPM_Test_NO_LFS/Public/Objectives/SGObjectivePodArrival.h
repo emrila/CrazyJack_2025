@@ -10,7 +10,6 @@ Written by
 #pragma once
 
 #include "CoreMinimal.h"
-#include "LevelSequence.h"
 #include "Objectives/SGObjectiveBase.h"
 #include "SGObjectivePodArrival.generated.h"
 

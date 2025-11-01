@@ -3,11 +3,8 @@
 // comment
 #include "Components/Objectives/SGOpenAtObjectiveCompleteComponent.h"
 
-#include "SPM_Test_NO_LFS.h"
-#include "Core/SGGameInstance.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
 #include "Kismet/GameplayStatics.h"
-#include "Objectives/SGGameObjectivesHandler.h"
 #include "Objectives/SGObjectiveBase.h"
 
 

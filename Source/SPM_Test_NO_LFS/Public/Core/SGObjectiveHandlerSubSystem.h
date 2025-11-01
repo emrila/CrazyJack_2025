@@ -10,7 +10,6 @@
 
 #include "CoreMinimal.h"
 #include "Subsystems/WorldSubsystem.h"
-#include "SPM_Test_NO_LFS.h"
 #include "Objectives/SGGameObjectivesHandler.h"
 #include "Engine/Engine.h"
 #include "SGObjectiveHandlerSubSystem.generated.h"

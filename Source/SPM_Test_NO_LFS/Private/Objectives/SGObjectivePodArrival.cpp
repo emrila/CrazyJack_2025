@@ -3,13 +3,11 @@
 // comment
 #include "Objectives/SGObjectivePodArrival.h"
 
-#include "LevelSequencePlayer.h"
-#include "MovieSceneSequencePlaybackSettings.h"
+#include "SPM_Test_NO_LFS.h"
 #include "Objectives/SGObjectiveToolTipWidget.h"
 #include "Player/SGPlayerCharacter.h"
 #include "Components/SphereComponent.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
-#include "Kismet/GameplayStatics.h"
 #include "Objectives/SGHorizontalBoxObjective.h"
 
 

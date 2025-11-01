@@ -7,7 +7,6 @@
 #include "Player/SGPlayerCharacter.h"
 #include "Components/SphereComponent.h"
 #include "Core/SGObjectiveHandlerSubSystem.h"
-#include "Objectives/SGHorizontalBoxObjective.h"
 
 
 ASGObjectiveDefendThePod::ASGObjectiveDefendThePod()

@@ -8,7 +8,6 @@
 #include "Kismet/GameplayStatics.h"
 #include "Objectives/SGTerminalWidget.h"
 #include "Player/SGPlayerCharacter.h"
-#include "Player/SGPlayerController.h"
 #include "SaveGame/SGSaveGame.h"
 
 void USGGameInstance::Init()

@@ -3,10 +3,7 @@
 
 #include "Objectives/SGObjectiveToolTipWidget.h"
 #include "Objectives/SGHorizontalBoxObjective.h"
-#include "Animation/WidgetAnimation.h"
-#include "Animation/WidgetAnimationEvents.h"
 #include "Blueprint/WidgetLayoutLibrary.h"
-#include "Components/CanvasPanelSlot.h"
 #include "Components/Image.h"
 #include "Components/Overlay.h"
 #include "Components/ScaleBox.h"
@@ -16,7 +13,6 @@
 #include "Core/SGObjectiveHandlerSubSystem.h"
 
 #include "Kismet/GameplayStatics.h"
-#include "UI/Widgets/SGDifficultyBarWidget.h"
 #include "Objectives/SGObjectiveBase.h"
 
 void USGObjectiveToolTipWidget::NativeConstruct()

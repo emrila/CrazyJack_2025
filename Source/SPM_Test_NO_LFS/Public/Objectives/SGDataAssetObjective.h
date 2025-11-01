@@ -10,7 +10,6 @@ Written by
 #pragma once
 
 #include "CoreMinimal.h"
-#include "SGObjectiveBase.h"
 #include "Objectives/Config/SGObjectiveConfig.h"
 #include "Engine/DataAsset.h"
 #include "SGDataAssetObjective.generated.h"

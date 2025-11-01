@@ -3,24 +3,21 @@
 
 #include "Core/SGObjectiveHandlerSubSystem.h"
 
-#include "JsonObjectConverter.h"
+#include "SPM_Test_NO_LFS.h"
 #include "Core/SGGameInstance.h"
 #include "Enemies/Characters/SGEnemyCharacter.h"
-#include "Objectives/SGObjectiveBase.h"
-#include "Objectives/SGObjectiveToolTipWidget.h"
-#include "Pickups/SGPickUpObjectiveCollect.h"
-#include "Objectives/SGTerminalWidget.h"
-#include "Components/Button.h"
 #include "Kismet/GameplayStatics.h"
 #include "Objectives/SGDataAssetObjective.h"
 #include "Objectives/SGHorizontalBoxObjective.h"
+#include "Objectives/SGObjectiveBase.h"
 #include "Objectives/SGObjectiveCollectEmAll.h"
-#include "Objectives/Config/SGObjectiveConfig.h"
 #include "Objectives/SGObjectiveDefendThePod.h"
 #include "Objectives/SGObjectivePodArrival.h"
-#include "Objectives/SaveData/SGObjectiveSaveData.h"
+#include "Objectives/SGObjectiveToolTipWidget.h"
+#include "Objectives/SGTerminalWidget.h"
+#include "Objectives/Config/SGObjectiveConfig.h"
+#include "Pickups/SGPickUpObjectiveCollect.h"
 #include "Player/SGPlayerController.h"
-#include "SaveGame/SGSaveGame.h"
 
 
 void USGObjectiveHandlerSubSystem::Initialize(FSubsystemCollectionBase& Collection)
@@ -386,5 +383,3 @@ void USGObjectiveHandlerSubSystem::RemoveCurrentObjective()
 	// Borde CurrentObjective vara något annat istället för nullptr när det inte är aktiverat?
 	CurrentObjective = nullptr;		
 }
-
-

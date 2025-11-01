@@ -7,7 +7,6 @@
 #include "BehaviorTree/BehaviorTreeComponent.h"
 #include "BehaviorTree/BlackboardComponent.h"
 #include "BehaviorTree/Blackboard/BlackboardKeyType_Bool.h"
-#include "BehaviorTree/Blackboard/BlackboardKeyType_String.h"
 #include "BehaviorTree/Blackboard/BlackboardKeyType_Vector.h"
 #include "Enemies/Characters/SGEnemyCharacter.h"
 #include "Enemies/Managers/SGEnemySpawnManager.h"
@@ -428,5 +427,3 @@ ASGEnemyCharacter* ASGAIControllerEnemy::GetControlledEnemy()
 {
 	return ControlledEnemy;
 }
-
-

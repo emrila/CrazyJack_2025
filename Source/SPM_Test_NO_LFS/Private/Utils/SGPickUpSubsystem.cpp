@@ -1,6 +1,5 @@
 ﻿#include "Utils/SGPickUpSubsystem.h"
 
-#include "SPM_Test_NO_LFS.h"
 #include "Enemies/Characters/SGEnemyCharacter.h"
 #include "Pickups/SGPickUp.h"
 #include "Utils/SGDeveloperSettings.h"
@@ -123,4 +122,3 @@ void USGPickUpSubsystem::DropItem(ASGEnemyCharacter* EnemyCharacter)
 		}
 	}
 }
-
